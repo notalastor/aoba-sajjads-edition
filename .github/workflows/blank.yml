@@ -51,4 +51,8 @@ jobs:
             build/libs/*.jar
             !build/libs/*-sources.jar
 
-      - name:
+      - name: Upload Baritone jar
+        uses: actions/upload-artifact@v4
+        with:
+          name: Baritone
+          path: libs/baritone-api-fabric-*.jar
